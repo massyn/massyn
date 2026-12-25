@@ -8,6 +8,7 @@ Projects I'm currently working on
 | [mddoco](https://github.com/massyn/mddoco)   | Markdown-to-html and pdf generator                           | [mddoco](https://pypi.org/project/mddoco/)   | [mddoco](https://mddoco.massyn.net)   |
 | [cve-db](https://github.com/massyn/nvd-cve)  | NVD CVE Database                                             | -                                            | [cve](https://cve.massyn.net)         |
 | [isms](https://github.com/massyn/isms)       | ISO27001 ISMS Documentation                                  | -                                            | [isms](https://isms.massyn.net)       |
+| [metrics](https://github.com/massyn/metrics) | Metrics Library                                              | -                                            | [metrics](https://metrics.massyn.net) |
 
 - 💬 Ask me about Python, AWS, Security, Cyber, Data engineering.
 - 📫 How to reach me: [Mastodon](https://aus.social/@massyn)
